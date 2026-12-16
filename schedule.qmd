@@ -1,0 +1,44 @@
+---
+title: "Schedule & Readings"
+toc: false
+---
+
+::: {.column-margin}
+### Note on the schedule
+
+*Keep in mind that some of this schedule could change throughout the semester. However, if anything changes I'll update this page, and I'll be sure to give you plenty of advance notice.*
+
+### Books
+
+- [*Think Python*](https://allendowney.github.io/ThinkPython/index.html) 3rd Edition, Allen B. Downey, Green Tea Press, 2024.
+- [*The Missing Semester of Your CS Education*](https://missing.csail.mit.edu/), Anish Athalye, Jon Gjengset, and Jose Javier Gonzalez Ortiz, MIT, 2026.
+:::
+
+## Class Schedule
+
+**All course readings, unless otherwise noted, are in the book [*Think Python*](https://allendowney.github.io/ThinkPython/index.html) by Allen B. Downey or on MIT's [Missing Semester](https://missing.csail.mit.edu/) website.**
+
+Dates|Monday|Wednesday|Friday
+---|-------|-----|---
+||**Unit 1: Computers and You**
+13–15 Jan.|NO CLASS on Monday|Introductions: What is a Computer?|Command-Line Interface (CLI)
+20–22 Jan.|NO CLASS on Monday|CLI & Running Code|Managing Files & Reading Code
+25–29 Jan.|Reading & Debugging Code|Reading & Debugging Code, IDEs|Work on File System Project
+||**Unit 2: Programming Fundamentals**
+1–5 Feb.|**[File System Project](assignments/file-system.md) Due**, [Programming as a Way of Thinking](https://allendowney.github.io/ThinkPython/chap01.html)|[Variables & Statements](https://allendowney.github.io/ThinkPython/chap02.html)|[Variables & Statements](https://allendowney.github.io/ThinkPython/chap02.html), *PAL Check-in 1*
+8–12 Feb.|[Functions](https://allendowney.github.io/ThinkPython/chap03.html)|[Functions](https://allendowney.github.io/ThinkPython/chap03.html)|[Functions & Interfaces](https://allendowney.github.io/ThinkPython/chap04.html#)
+15–19 Feb.|**Coding Project I Due**, [Functions & Interfaces](https://allendowney.github.io/ThinkPython/chap04.html#)|Review for Exam|**Terminology Exam I**
+22–26 Feb.|[Conditionals & Recursion](https://allendowney.github.io/ThinkPython/chap05.html)|[Conditionals & Recursion](https://allendowney.github.io/ThinkPython/chap05.html)|[Return Values](https://allendowney.github.io/ThinkPython/chap06.html)
+1–5 Mar.|[Return Values](https://allendowney.github.io/ThinkPython/chap06.html)|[Iteration & Search](https://allendowney.github.io/ThinkPython/chap07.html)|[Iteration & Search](https://allendowney.github.io/ThinkPython/chap07.html)
+8–12 Mar.|SPRING BREAK (NO CLASS)||
+15–19 Mar.|[Lists](https://allendowney.github.io/ThinkPython/chap09.html)|[Dictionaries](https://allendowney.github.io/ThinkPython/chap10.html)|[Tuples](https://allendowney.github.io/ThinkPython/chap11.html), *PAL Check-in 2*
+22–26 Mar.|Review for Exam|**Coding Exam**|Imperative, Functional, & Object-Oriented Programming
+||**Unit 3: Coding in the Real World**
+29 Mar.–2 Apr.|Libraries and Modules|Virtual Environments|Virtual Environments
+5–9 Apr.|**Coding Project II Due**, Intro to Final Project|Version Control w/ Git|Git & GitHub
+12–16 Apr.|Work on Final Project|Review for Exam|**Terminology Exam II**
+19–23 Apr.|Agentic Coding|Agentic Coding|Work on Final Project, *PAL Check-in 3*
+26 Apr.|**Final Project Due**||
+Saturday 1 May 9am-12pm|NO FINAL EXAM
+
+: {.striped .hover tbl-colwidths="[10,35,25,25]"}

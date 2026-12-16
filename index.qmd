@@ -1,0 +1,41 @@
+---
+title: "The Art & Science of Programming"
+subtitle: <a class="btn btn-info" href="schedule.qmd">Schedule</a> <a class="btn btn-info" href="assignments.md">Assignments</a> <a class="btn btn-info" href="policies.md">Course Policies</a> <a class="btn btn-info" href="https://sakai.washjeff.edu">Sakai</a>
+toc: false
+title-block-banner: apple1.jpg
+title-block-banner-color: "#041690"
+---
+
+::: {.card .border-primary .mb-3}
+
+:::: {.card-body}
+
+CIS 120. Washington & Jefferson College. Spring 2027.
+
+**Meeting Time: MWF 1:10-2:10pm**
+
+**Dr. Ladd’s Student Drop-In Hours: Tues. 1–3pm, Wed. 2:30pm–4:30pm  TECH 201**  
+**or email for appointment, jladd@washjeff.edu**
+
+**[PAL Tutoring](policies.md#cis-pal-tutors) Hours: 7-10pm Sunday–Thursday on Tech Center 2nd Floor**
+
+::::
+
+:::
+
+## Course Description
+
+An introduction to fundamental programming and computing concepts, including understanding file management, basic programming skills, and working in coding environments with version control. Students will learn key terminology and complete coding projects that showcase programming’s usefulness across different disciplines and areas of study.
+
+## Learning Goals
+
+At the end of this course, you should be able to:
+
+- Demonstrate fundamental programming skills which are independent of language
+- Read and write code, conduct memory traces, and debug errors
+- Understand file systems, file management, OS basics, and command-line navigation
+- Work with common coding environments and tools, such as version control, AI code completion, and integrated development environments
+- Appreciate the ways programming is applied across disciplines
+
+
+<small>Banner image: The [Apple I](https://commons.wikimedia.org/wiki/Special:Redirect/page/109364693), Apple's very first product. By Achim Baqué - <a rel="nofollow" class="external free" href="https://www.apple1registry.com/en/press.html">https://www.apple1registry.com/en/press.html</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a></small>
