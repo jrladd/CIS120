@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule & Readings",
+    "section": "",
+    "text": "Keep in mind that some of this schedule could change throughout the semester. However, if anything changes I’ll update this page, and I’ll be sure to give you plenty of advance notice.\n\n\n\n\nThink Python 3rd Edition, Allen B. Downey, Green Tea Press, 2024.\nThe Missing Semester of Your CS Education, Anish Athalye, Jon Gjengset, and Jose Javier Gonzalez Ortiz, MIT, 2026."
+  },
+  {
+    "objectID": "schedule.html#class-schedule",
+    "href": "schedule.html#class-schedule",
+    "title": "Schedule & Readings",
+    "section": "Class Schedule",
+    "text": "Class Schedule\nAll course readings, unless otherwise noted, are in the book Think Python by Allen B. Downey or on MIT’s Missing Semester website.\n\n\n\n\n\n\n\n\n\nDates\nMonday\nWednesday\nFriday\n\n\n\n\n\nUnit 1: Computers and You\n\n\n\n\n13–15 Jan.\nNO CLASS on Monday\nIntroductions: What is a Computer?\nCommand-Line Interface (CLI)\n\n\n20–22 Jan.\nNO CLASS on Monday\nCLI & Running Code\nManaging Files & Reading Code\n\n\n25–29 Jan.\nReading & Debugging Code\nReading & Debugging Code, IDEs\nWork on File System Project\n\n\n\nUnit 2: Programming Fundamentals\n\n\n\n\n1–5 Feb.\nFile System Project Due, Programming as a Way of Thinking\nVariables & Statements\nVariables & Statements, PAL Check-in 1\n\n\n8–12 Feb.\nFunctions\nFunctions\nFunctions & Interfaces\n\n\n15–19 Feb.\nCoding Project I Due, Functions & Interfaces\nReview for Exam\nTerminology Exam I\n\n\n22–26 Feb.\nConditionals & Recursion\nConditionals & Recursion\nReturn Values\n\n\n1–5 Mar.\nReturn Values\nIteration & Search\nIteration & Search\n\n\n8–12 Mar.\nSPRING BREAK (NO CLASS)\n\n\n\n\n15–19 Mar.\nLists\nDictionaries\nTuples, PAL Check-in 2\n\n\n22–26 Mar.\nReview for Exam\nCoding Exam\nImperative, Functional, & Object-Oriented Programming\n\n\n\nUnit 3: Coding in the Real World\n\n\n\n\n29 Mar.–2 Apr.\nLibraries and Modules\nVirtual Environments\nVirtual Environments\n\n\n5–9 Apr.\nCoding Project II Due, Intro to Final Project\nVersion Control w/ Git\nGit & GitHub\n\n\n12–16 Apr.\nWork on Final Project\nReview for Exam\nTerminology Exam II\n\n\n19–23 Apr.\nAgentic Coding\nAgentic Coding\nWork on Final Project, PAL Check-in 3\n\n\n26 Apr.\nFinal Project Due\n\n\n\n\nSaturday 1 May 9am-12pm\nNO FINAL EXAM"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Art & Science of Programming",
+    "section": "",
+    "text": "CIS 120. Washington & Jefferson College. Spring 2027.\nMeeting Time: MWF 1:10-2:10pm\nDr. Ladd’s Student Drop-In Hours: Tues. 1–3pm, Wed. 2:30pm–4:30pm TECH 201\nor email for appointment, jladd@washjeff.edu\nPAL Tutoring Hours: 7-10pm Sunday–Thursday on Tech Center 2nd Floor"
+  },
+  {
+    "objectID": "index.html#course-description",
+    "href": "index.html#course-description",
+    "title": "The Art & Science of Programming",
+    "section": "Course Description",
+    "text": "Course Description\nAn introduction to fundamental programming and computing concepts, including understanding file management, basic programming skills, and working in coding environments with version control. Students will learn key terminology and complete coding projects that showcase programming’s usefulness across different disciplines and areas of study."
+  },
+  {
+    "objectID": "index.html#learning-goals",
+    "href": "index.html#learning-goals",
+    "title": "The Art & Science of Programming",
+    "section": "Learning Goals",
+    "text": "Learning Goals\nAt the end of this course, you should be able to:\n\nDemonstrate fundamental programming skills which are independent of language\nRead and write code, conduct memory traces, and debug errors\nUnderstand file systems, file management, OS basics, and command-line navigation\nWork with common coding environments and tools, such as version control, AI code completion, and integrated development environments\nAppreciate the ways programming is applied across disciplines\n\nBanner image: The Apple I, Apple’s very first product. By Achim Baqué - https://www.apple1registry.com/en/press.html, CC BY-SA 4.0"
+  },
+  {
+    "objectID": "assignments/file-system.html",
+    "href": "assignments/file-system.html",
+    "title": "File System Project",
+    "section": "",
+    "text": "Complete by: Monday 1 Feb. at class time\nThe goal of this assignment is to help you practice managing and understanding code files and directory structures.\nGo to the Sakai page for this assignment, download the ZIP archive, and do the following:\n\nUnzip the archive onto a computer’s local file system, to a location where you will be able to work with the files.\nExecute the code in all of the .py files. This will result in two new output files.\n\n\nn.b. Executing the code will require some debugging. You will need to read the error messages to find and correct the bugs. Fix the bugs, but don’t otherwise alter the code.\n\n\nRename all files in the directory so that they follow the form YOURLASTNAME_FILENAME.extension.\nRename to the directory (and later the resulting ZIP archive) to YOURLASTNAME_DIRNAME.\nCreate a new file, README.md, that is organized with headings and other markdown formatting. The file should include the following information:\n\n\nYour name\nThe character, word, and line counts of all files in the directory (the code files, as well as input and output files).\nOne or two paragraphs explaining what the code in this directory does. (You should not describe the code line-by-line. Simply explain how the code takes the input and produces its output, using the terminology we learned in class.)\n\n\nCompress the directory back into a ZIP archive, now with its new name.\nSubmit the ZIP archive to the Sakai assignment AND email it to me as a file attachment by the assignment deadline.\n\n\nn.b. The goal of this final step is to make sure you understand both file uploading and email attachments, which is why it’s important that you submit this assignment two different ways."
+  },
+  {
+    "objectID": "assignments.html",
+    "href": "assignments.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "On this page you’ll find prompts for the different assignments in our course, as well as a breakdown of assignments. Additional information about assignments and grading can be found on the Course Policies page."
+  },
+  {
+    "objectID": "assignments.html#assignment-breakdown",
+    "href": "assignments.html#assignment-breakdown",
+    "title": "Assignments",
+    "section": "Assignment Breakdown",
+    "text": "Assignment Breakdown\n\n\n\nPercentage\nAssignment\n\n\n\n\n10%\nParticipation & PAL Check-Ins\n\n\n\nProjects\n\n\n10%\nFile System Project\n\n\n10%\nCoding Project I\n\n\n10%\nCoding Project II\n\n\n15%\nFinal Project\n\n\n\nExams\n\n\n15%\nTerminology Exam I\n\n\n15%\nTerminology Exam II\n\n\n15%\nCoding Exam"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
